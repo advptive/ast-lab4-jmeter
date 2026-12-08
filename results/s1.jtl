@@ -1,0 +1,43 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796767192209,965,01 Головна сторінка-536,200,OK,Thread Group 1-1,text,true,,25089,469,1,1,https://www.microsoft.com/uk-ua/,964,0,743
+1796767195195,28,01 Головна сторінка-566,200,OK,Thread Group 1-1,text,true,,1185,971,1,1,https://www.microsoft.com/store/buy/cartcount,28,0,0
+1796767190157,993,01 Головна сторінка,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,26274,1440,1,1,null,992,4073,743
+1796767197236,1187,02 Microsoft 365-581,200,OK,Thread Group 1-1,text,true,,62822,946,1,1,https://www.microsoft.com/uk-ua/microsoft-365,1170,0,0
+1796767200439,157,02 Microsoft 365-647,200,OK,Thread Group 1-1,text,true,,3999,665,1,1,https://login.microsoftonline.com/savedusers?appid=10fa57ef-4895-4ab2-872c-8c3613d4f7fb&wreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc&idpflag=proxy,157,0,90
+1796767202609,276,02 Microsoft 365-648,200,OK,Thread Group 1-1,text,true,,7184,686,1,1,https://login.live.com/Me.srf?wa=wsignin1.0&idpflag=indirect&id=12&wreply=https%3A%2F%2Flogin.microsoftonline.com&owreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc,276,0,107
+1796767195224,1620,02 Microsoft 365,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,74005,2297,1,1,null,1603,6043,197
+1796767204889,100,03 Windows-660,200,OK,Thread Group 1-1,text,true,,25271,940,1,1,https://www.microsoft.com/uk-ua/windows,95,0,0
+1796767202886,100,03 Windows,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,25271,940,1,1,null,95,2005,0
+1796767207005,1799,04 Edge-708,200,OK,Thread Group 1-1,text,true,,35008,3023,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,804,0,0
+1796767207005,804,04 Edge-708-0,301,Moved Permanently,Thread Group 1-1,text,true,,893,1149,1,1,https://www.microsoft.com/uk-ua/edge,804,0,0
+1796767207812,538,04 Edge-708-1,302,Found,Thread Group 1-1,text,true,,669,924,1,1,https://explore.microsoft.com/uk-ua/edge/,538,0,104
+1796767208351,453,04 Edge-708-2,200,OK,Thread Group 1-1,text,true,,33446,950,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,453,0,0
+1796767204991,1799,04 Edge,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,35008,3023,1,1,null,804,2014,0
+1796767210815,99,01 Головна сторінка-536,200,OK,Thread Group 1-1,text,true,,24952,1145,1,1,https://www.microsoft.com/uk-ua/,94,0,0
+1796767212922,55,01 Головна сторінка-566,200,OK,Thread Group 1-1,text,true,,1185,1486,1,1,https://www.microsoft.com/store/buy/cartcount,55,0,0
+1796767208804,154,01 Головна сторінка,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,26137,2631,1,1,null,149,4019,0
+1796767214985,378,02 Microsoft 365-581,200,OK,Thread Group 1-1,text,true,,62822,1461,1,1,https://www.microsoft.com/uk-ua/microsoft-365,369,0,0
+1796767217373,76,02 Microsoft 365-647,200,OK,Thread Group 1-1,text,true,,3017,1573,1,1,https://login.microsoftonline.com/savedusers?appid=10fa57ef-4895-4ab2-872c-8c3613d4f7fb&wreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc&idpflag=proxy,76,0,0
+1796767219462,141,02 Microsoft 365-648,200,OK,Thread Group 1-1,text,true,,7246,1145,1,1,https://login.live.com/Me.srf?wa=wsignin1.0&idpflag=indirect&id=12&wreply=https%3A%2F%2Flogin.microsoftonline.com&owreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc,141,0,0
+1796767212977,595,02 Microsoft 365,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,73085,4179,1,1,null,586,6031,0
+1796767221615,109,03 Windows-660,200,OK,Thread Group 1-1,text,true,,24947,1455,1,1,https://www.microsoft.com/uk-ua/windows,108,0,0
+1796767219603,109,03 Windows,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,24947,1455,1,1,null,108,2012,0
+1796767223739,1705,04 Edge-708,200,OK,Thread Group 1-1,text,true,,34988,3932,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,840,0,0
+1796767223739,840,04 Edge-708-0,301,Moved Permanently,Thread Group 1-1,text,true,,893,1452,1,1,https://www.microsoft.com/uk-ua/edge,840,0,0
+1796767224580,140,04 Edge-708-1,302,Found,Thread Group 1-1,text,true,,649,1227,1,1,https://explore.microsoft.com/uk-ua/edge/,140,0,0
+1796767224721,723,04 Edge-708-2,200,OK,Thread Group 1-1,text,true,,33446,1253,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,722,0,0
+1796767221725,1705,04 Edge,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,34988,3932,1,1,null,840,2014,0
+1796767227454,118,01 Головна сторінка-536,200,OK,Thread Group 1-1,text,true,,24957,1448,1,1,https://www.microsoft.com/uk-ua/,118,0,0
+1796767229585,36,01 Головна сторінка-566,200,OK,Thread Group 1-1,text,true,,1185,1490,1,1,https://www.microsoft.com/store/buy/cartcount,36,0,0
+1796767225443,154,01 Головна сторінка,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,26142,2938,1,1,null,154,4024,0
+1796767231624,355,02 Microsoft 365-581,200,OK,Thread Group 1-1,text,true,,62822,1465,1,1,https://www.microsoft.com/uk-ua/microsoft-365,345,0,0
+1796767233994,83,02 Microsoft 365-647,200,OK,Thread Group 1-1,text,true,,3014,1573,1,1,https://login.microsoftonline.com/savedusers?appid=10fa57ef-4895-4ab2-872c-8c3613d4f7fb&wreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc&idpflag=proxy,83,0,0
+1796767236085,146,02 Microsoft 365-648,200,OK,Thread Group 1-1,text,true,,7311,1209,1,1,https://login.live.com/Me.srf?wa=wsignin1.0&idpflag=indirect&id=12&wreply=https%3A%2F%2Flogin.microsoftonline.com&owreply=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc,146,0,0
+1796767229621,584,02 Microsoft 365,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,73147,4247,1,1,null,574,6027,0
+1796767238235,169,03 Windows-660,200,OK,Thread Group 1-1,text,true,,24947,1459,1,1,https://www.microsoft.com/uk-ua/windows,136,0,0
+1796767236232,169,03 Windows,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,24947,1459,1,1,null,136,2003,0
+1796767240419,2107,04 Edge-708,200,OK,Thread Group 1-1,text,true,,34995,3944,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,457,0,0
+1796767240419,457,04 Edge-708-0,301,Moved Permanently,Thread Group 1-1,text,true,,893,1456,1,1,https://www.microsoft.com/uk-ua/edge,457,0,0
+1796767240876,684,04 Edge-708-1,302,Found,Thread Group 1-1,text,true,,649,1231,1,1,https://explore.microsoft.com/uk-ua/edge/,684,0,0
+1796767241561,965,04 Edge-708-2,200,OK,Thread Group 1-1,text,true,,33453,1257,1,1,https://explore.microsoft.com/uk-ua/edge/?form=MA13FJ&cs=2221276198,965,0,0
+1796767238404,2107,04 Edge,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,34995,3944,1,1,null,457,2016,0
